@@ -1,0 +1,10 @@
+{
+  "name": "Attack",
+  "description": "A basic strike that deals 10 damage.",
+  "target": "other",
+  "spriteName": "attack",
+  "affectedStat": "health",
+  "magnitude": -10,
+  "abilityType": "physical",
+  "cost": 0
+}

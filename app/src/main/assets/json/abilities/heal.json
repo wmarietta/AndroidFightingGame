@@ -1,0 +1,10 @@
+{
+  "name": "Heal",
+  "description": "Restores 30 health to an ally.",
+  "target": "self",
+  "spriteName": "heal_sprite",
+  "affectedStat": "health",
+  "magnitude": 30,
+  "abilityType": "special",
+  "cost": 10
+}

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal">
+
+
+    <ImageView
+        android:id="@+id/BattleUIListItemImage"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:src="@drawable/ki_blast"
+        android:layout_marginRight="2mm"/>
+
+    <TextView
+        android:id="@+id/BattleUIListItemText"
+        android:text="Default Text"
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="match_parent"
+        android:textSize="16dp"
+        android:gravity="center_vertical"/>
+
+</LinearLayout>

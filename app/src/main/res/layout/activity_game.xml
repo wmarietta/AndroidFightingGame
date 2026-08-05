@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".activities.GameActivity"
+    android:orientation="vertical"
+    android:background="@drawable/town">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="4"
+        >
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_weight="1"
+        android:layout_margin="2mm"
+        >
+
+
+
+        <Button
+            android:id="@+id/GameBattleButton"
+            android:layout_width="175dp"
+            android:layout_height="50dp"
+            android:text="Battle"
+            android:layout_gravity="center"
+            android:background="@drawable/largebutton"
+            app:backgroundTint="@null"
+            android:textColor="@color/black"
+            />
+
+        <Button
+            android:id="@+id/GameShopButton"
+            android:layout_width="175dp"
+            android:layout_height="50dp"
+            android:text="Shop"
+            android:layout_gravity="center"
+            android:background="@drawable/largebutton"
+            app:backgroundTint="@null"
+            android:textColor="@color/black"
+            />
+
+        <Button
+            android:id="@+id/GameCharacterSheetButton"
+            android:layout_width="175dp"
+            android:layout_height="50dp"
+            android:text="Character Sheet"
+            android:layout_gravity="center"
+            android:background="@drawable/largebutton"
+            app:backgroundTint="@null"
+            android:textColor="@color/black"/>
+
+        <Button
+            android:id="@+id/GameLevelUpButton"
+            android:layout_width="175dp"
+            android:layout_height="50dp"
+            android:text="Level Up"
+            android:layout_gravity="center"
+            android:background="@drawable/largebutton"
+            app:backgroundTint="@null"
+            android:textColor="@color/black"/>
+
+
+
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/GameCharacterSelectButton"
+        android:layout_width="175dp"
+        android:layout_height="50dp"
+        android:text="Character Select"
+        android:layout_gravity="center"
+        android:background="@drawable/largebutton"
+        app:backgroundTint="@null"
+        android:layout_marginBottom="4mm"
+        android:textColor="@color/black"/>
+
+
+</LinearLayout>

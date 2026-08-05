@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".activities.CharacterSheetActivity"
+    android:orientation="vertical"
+    android:layout_margin="2mm">
+
+    <TextView
+        android:id="@+id/CharacterSheetName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Character Name"
+        android:textSize="28dp"
+        android:gravity="center"
+        android:layout_marginBottom="4mm"/>
+
+    <ImageView
+        android:id="@+id/CharacterSheetImage"
+        android:layout_width="250dp"
+        android:layout_height="250dp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="4mm"/>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:layout_weight="4"
+        android:layout_margin="4mm">
+
+        <TextView
+            android:id="@+id/CharacterSheetLevel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Level:"
+            android:textSize="20dp"
+            android:layout_marginBottom="1mm"/>
+
+        <TextView
+            android:id="@+id/CharacterSheetExp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Exp:"
+            android:textSize="20dp"
+            android:layout_marginBottom="1mm"/>
+
+        <TextView
+            android:id="@+id/CharacterSheetHealth"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Health:"
+            android:textSize="20dp"
+            android:layout_marginBottom="1mm"/>
+
+        <TextView
+            android:id="@+id/CharacterSheetMana"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Mana:"
+            android:textSize="20dp"
+            android:layout_marginBottom="1mm"/>
+
+        <TextView
+            android:id="@+id/CharacterSheetStrength"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Strength:"
+            android:textSize="20dp"
+            android:layout_marginBottom="1mm"/>
+
+        <TextView
+            android:id="@+id/CharacterSheetAgility"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Agility:"
+            android:textSize="20dp"
+            android:layout_marginBottom="1mm"/>
+
+        <TextView
+            android:id="@+id/CharacterSheetIntelligence"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Intelligence:"
+            android:textSize="20dp"
+            android:layout_marginBottom="1mm"/>
+
+        <TextView
+            android:id="@+id/CharacterSheetGold"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Gold:"
+            android:textSize="20dp"
+            android:layout_marginBottom="1mm"/>
+
+    </LinearLayout>
+
+
+    <Button
+        android:id="@+id/CharacterSheetDoneButton"
+        android:layout_width="200dp"
+        android:layout_height="50dp"
+        android:text="Done"
+        android:layout_gravity="center"
+        android:background="@drawable/largebutton"
+        app:backgroundTint="@null"
+        android:textColor="@color/black"/>
+
+
+
+</LinearLayout>

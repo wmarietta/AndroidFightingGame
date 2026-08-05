@@ -1,0 +1,10 @@
+{
+  "name": "potionheal",
+  "description": "Heals 100 health",
+  "target": "self",
+  "spriteName": "health_potion",
+  "affectedStat": "health",
+  "magnitude": 100,
+  "abilityType": "none",
+  "cost": 0
+}

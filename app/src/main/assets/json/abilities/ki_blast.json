@@ -1,0 +1,10 @@
+{
+  "name": "Ki Blast",
+  "description": "Deals 50 special damage to an enemy.",
+  "cost": 50,
+  "target": "other",
+  "spriteName": "ki_blast",
+  "affectedStat": "health",
+  "magnitude": -20,
+  "abilityType": "special"
+}

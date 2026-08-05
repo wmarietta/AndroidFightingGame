@@ -1,0 +1,10 @@
+{
+  "name": "Flee",
+  "description": "Flee from combat.",
+  "target": "self",
+  "spriteName": "flee",
+  "affectedStat": "health",
+  "magnitutde": 0,
+  "abilityType": "special",
+  "cost": 0
+}

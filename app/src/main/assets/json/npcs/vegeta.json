@@ -1,0 +1,24 @@
+{
+  "abilities": [
+    "attack.json",
+    "ki_blast.json"
+  ],
+  "characterName": "Vegeta",
+  "gold": 100,
+  "items": [
+    "health_potion.json"
+  ],
+  "spriteName": "vegeta",
+  "stats": {
+    "agility": 10,
+    "currentExp": 100,
+    "health": 100,
+    "intelligence": 10,
+    "level": 20,
+    "mana": 100,
+    "maxExp": 100,
+    "maxHealth": 100,
+    "maxMana": 100,
+    "strength": 10
+  }
+}

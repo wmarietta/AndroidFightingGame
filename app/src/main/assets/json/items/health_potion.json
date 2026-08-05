@@ -1,0 +1,6 @@
+{
+  "name": "Health Potion",
+  "description": "Restores health using the Heal ability.",
+  "spriteName": "health_potion",
+  "ability": "potionheal.json"
+}
